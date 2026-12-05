@@ -1,0 +1,13 @@
+# Core (required)
+opencv-python>=4.8      # screenshots, template matching, the template-cropping GUI
+numpy>=1.24
+requests>=2.31          # REST fallback for the AI API
+
+# AI planner (recommended) - Google Gemini SDK
+google-genai>=1.0
+
+# Optional
+# pytesseract>=0.3      # extra OCR fallback for digits (also needs the Tesseract program)
+
+# Development / tests
+pytest>=7
